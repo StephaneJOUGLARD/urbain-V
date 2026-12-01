@@ -6,14 +6,22 @@
   <atom:link href="https://urbain-v.fr/actualites/flux.xml" rel="self" type="application/rss+xml"/>
   <description>Loi Jeanbrun, déficit foncier, DPE, MaPrimeRénov’, copropriété : les actualités juridiques et techniques de la rénovation et de la réhabilitation des logements anciens, vérifiées et sourcées.</description>
   <language>fr-fr</language>
-  <lastBuildDate>Sun, 08 Nov 2026 08:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0100</lastBuildDate>
   <item>
-    <title>Projet de loi « Relance et décentralisation du logement » : ce qui pourrait changer pour l’ancien</title>
+    <title>Loi Malraux : six nouveaux sites patrimoniaux remarquables dans le quart sud-est, ce qu’il faut vérifier</title>
+    <link>https://urbain-v.fr/actualites/loi-malraux-nouveaux-sites-patrimoniaux-remarquables-sud-est/</link>
+    <guid isPermaLink="true">https://urbain-v.fr/actualites/loi-malraux-nouveaux-sites-patrimoniaux-remarquables-sud-est/</guid>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Fiscalité</category>
+    <description>Albertville, Rumilly, Valréas, Entrevaux, Colmars, Castellane : six centres anciens classés SPR en 2026. Taux Malraux, PSMV, PVAP, budget 2027 : le point.</description>
+  </item>
+  <item>
+    <title>Projet de loi Relance logement adopté par l’Assemblée : ce qui pourrait changer pour l’ancien</title>
     <link>https://urbain-v.fr/actualites/projet-de-loi-relance-logement-ancien-2026/</link>
     <guid isPermaLink="true">https://urbain-v.fr/actualites/projet-de-loi-relance-logement-ancien-2026/</guid>
     <pubDate>Sun, 08 Nov 2026 08:00:00 +0100</pubDate>
     <category>Législation</category>
-    <description>Seuil de travaux du dispositif Jeanbrun abaissé à 20 %, remise en location des passoires F et G sous engagement de travaux : où en est le projet de loi « Relance et décentralisation du logement » ?</description>
+    <description>Adopté par l’Assemblée nationale le 24 novembre 2026, le projet de loi Relance logement passe en commission mixte paritaire : loi Jeanbrun, passoires F et G, ancien.</description>
   </item>
   <item>
     <title>MaPrimeRénov’ : ce qui change pour les demandes déposées depuis le 1er septembre 2026</title>

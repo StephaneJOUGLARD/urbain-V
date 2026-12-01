@@ -2,20 +2,97 @@
   "_note": "Source de la rubrique Actualités. Ne pas modifier les pages /actualites/ à la main : éditer ce fichier et tools/actualites/contenu/<slug>.html, puis lancer python3 tools/actualites/build.py. Voir tools/actualites/LISEZMOI.md.",
   "articles": [
     {
+      "slug": "loi-malraux-nouveaux-sites-patrimoniaux-remarquables-sud-est",
+      "date_tri": "2026-12-01",
+      "date_affichee": "1er décembre 2026",
+      "rubrique": "Fiscalité",
+      "titre": "Loi Malraux : six nouveaux sites patrimoniaux remarquables dans le quart sud-est, ce qu’il faut vérifier",
+      "titre_court": "Loi Malraux et nouveaux SPR du sud-est",
+      "titre_seo": "Loi Malraux 2026 : nouveaux sites patrimoniaux remarquables · URBAIN V",
+      "description": "Albertville, Rumilly, Valréas, Entrevaux, Colmars, Castellane : six centres anciens classés SPR en 2026. Taux Malraux, PSMV, PVAP, budget 2027 : le point.",
+      "chapo": "Six centres anciens de Savoie, de Haute-Savoie, du Vaucluse et des Alpes-de-Haute-Provence ont été classés en site patrimonial remarquable depuis l’été 2026. Un classement ouvre la voie à la loi Malraux, mais le taux de la réduction d’impôt dépend du plan qui couvre le site.",
+      "a_retenir": [
+        "Arrêtés de classement en SPR : Albertville (25 juin 2026), Rumilly, Valréas, Entrevaux, Colmars-les-Alpes et Castellane (22 septembre 2026).",
+        "Réduction d’impôt Malraux : 30 % avec un PSMV approuvé ; 22 % avec un PVAP approuvé ou une restauration déclarée d’utilité publique.",
+        "Dépenses retenues dans la limite de 400 000 € sur quatre années consécutives, location nue de neuf ans en résidence principale.",
+        "Le projet de loi de finances pour 2027, encore en cours d’examen, ne modifie pas le dispositif à ce stade."
+      ],
+      "mots_cles": [
+        "loi Malraux",
+        "site patrimonial remarquable",
+        "défiscalisation immobilière",
+        "rénovation immeuble ancien",
+        "PSMV",
+        "PVAP",
+        "marchand de biens",
+        "budget 2027"
+      ],
+      "publie_le": "2026-12-01",
+      "mis_a_jour_le": "2026-12-01",
+      "sources": [
+        {
+          "titre": "Article 199 tervicies du code général des impôts (réduction d’impôt Malraux)",
+          "editeur": "Légifrance",
+          "date": "version en vigueur depuis le 1er janvier 2024",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048806449"
+        },
+        {
+          "titre": "Arrêté du 22 septembre 2026 portant classement du site patrimonial remarquable de Valréas (Vaucluse)",
+          "editeur": "Légifrance (JORF n° 0225)",
+          "date": "26 septembre 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054902670"
+        },
+        {
+          "titre": "Arrêté du 25 juin 2026 portant classement du site patrimonial remarquable d’Albertville (Savoie)",
+          "editeur": "Légifrance",
+          "date": "2 juillet 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054371712"
+        },
+        {
+          "titre": "Des arrêtés de sites patrimoniaux remarquables (SPR) publiés au 2e semestre 2026",
+          "editeur": "Cerema, Outils de l’aménagement",
+          "date": "26 octobre 2026",
+          "url": "https://outil2amenagement.cerema.fr/actualites/des-arretes-sites-patrimoniaux-remarquables-spr-publies-au-2e-semestre-2026"
+        },
+        {
+          "titre": "Projet de loi de finances pour 2027, amendement n° I-1602 (rejeté)",
+          "editeur": "Assemblée nationale",
+          "date": "15 octobre 2026",
+          "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/1602"
+        },
+        {
+          "titre": "Projet de loi de finances pour 2027",
+          "editeur": "Sénat",
+          "date": "novembre 2026",
+          "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html"
+        }
+      ],
+      "liens": [
+        {
+          "titre": "Loi Malraux, monuments historiques, déficit foncier : les dispositifs de l’ancien",
+          "url": "/investir/#dispositifs"
+        },
+        {
+          "titre": "Nos opérations en projet",
+          "url": "/operations/#en-projet"
+        }
+      ]
+    },
+    {
       "slug": "projet-de-loi-relance-logement-ancien-2026",
-      "date_tri": "2026-11-08",
-      "date_affichee": "En cours d’examen",
+      "date_tri": "2026-11-25",
+      "date_affichee": "Adopté par l’Assemblée le 24 novembre 2026",
       "rubrique": "Législation",
-      "titre": "Projet de loi « Relance et décentralisation du logement » : ce qui pourrait changer pour l’ancien",
+      "titre": "Projet de loi Relance logement adopté par l’Assemblée : ce qui pourrait changer pour l’ancien",
       "titre_court": "Projet de loi Relance logement",
       "titre_seo": "Projet de loi relance du logement 2026 : passoires, loi Jeanbrun, ancien · URBAIN V",
-      "description": "Seuil de travaux du dispositif Jeanbrun abaissé à 20 %, remise en location des passoires F et G sous engagement de travaux : où en est le projet de loi « Relance et décentralisation du logement » ?",
-      "chapo": "Présenté en Conseil des ministres le 24 juin 2026, adopté par le Sénat le 8 juillet puis par la commission des affaires économiques de l’Assemblée nationale le 22 septembre, le texte doit encore être examiné en séance publique. Plusieurs mesures concernent directement les logements anciens.",
+      "description": "Adopté par l’Assemblée nationale le 24 novembre 2026, le projet de loi Relance logement passe en commission mixte paritaire : loi Jeanbrun, passoires F et G, ancien.",
+      "chapo": "Adopté par le Sénat le 8 juillet puis par l’Assemblée nationale le 24 novembre 2026, le texte doit encore être arbitré en commission mixte paritaire, le 2 décembre, avant son adoption définitive. Plusieurs mesures concernent directement les logements anciens.",
       "a_retenir": [
-        "Texte en cours d’examen au Parlement : ses dispositions peuvent encore évoluer.",
-        "Dispositif Jeanbrun dans l’ancien : seuil de travaux ramené de 30 % à 20 % du prix d’acquisition et ouverture aux maisons individuelles, dans le texte du Gouvernement.",
-        "Passoires F et G : remise en location possible sous engagement de travaux, trois ans pour une maison, cinq ans en copropriété, dans le texte du Gouvernement.",
-        "Objectif affiché : deux millions de logements d’ici 2030."
+        "Texte adopté par les deux assemblées en première lecture, en des termes différents : rien n’est encore applicable.",
+        "Dispositif Jeanbrun dans l’ancien : seuil minimal de travaux supprimé dans le texte de l’Assemblée, au profit d’un critère de gain énergétique.",
+        "Passoires F et G : interdiction de louer supprimée en séance à l’Assemblée ; le Gouvernement veut rétablir en commission mixte paritaire un assouplissement assorti d’un engagement de travaux.",
+        "Commission mixte paritaire prévue le 2 décembre 2026."
       ],
       "mots_cles": [
         "projet de loi logement 2026",
@@ -26,18 +103,30 @@
         "investissement locatif ancien"
       ],
       "publie_le": "2026-11-08",
-      "mis_a_jour_le": "2026-11-08",
+      "mis_a_jour_le": "2026-12-01",
       "sources": [
         {
-          "titre": "Projet de loi visant la relance et la décentralisation du logement : le Gouvernement accélère le calendrier parlementaire",
-          "editeur": "Ministère de l’Aménagement du territoire et de la Transition écologique",
-          "date": "25 juin 2026",
-          "url": "https://www.ecologie.gouv.fr/presse/projet-loi-visant-relance-decentralisation-du-logement-gouvernement-accelere-calendrier"
+          "titre": "Adoption du projet de loi visant la relance et la décentralisation du logement, en première lecture",
+          "editeur": "Assemblée nationale",
+          "date": "24 novembre 2026",
+          "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/adoption-du-projet-de-loi-visant-la-relance-et-la-decentralisation-du-logement-en-premiere-lecture"
         },
         {
-          "titre": "Dossier législatif « Relance et décentralisation du logement »",
+          "titre": "Projet de loi, texte adopté n° 372",
+          "editeur": "Assemblée nationale",
+          "date": "24 novembre 2026",
+          "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0372_texte-adopte-seance"
+        },
+        {
+          "titre": "Loi Relance logement : adopté à l’Assemblée, le texte attend son arbitrage final le 2 décembre",
+          "editeur": "Banque des Territoires (Localtis)",
+          "date": "25 novembre 2026",
+          "url": "https://www.banquedesterritoires.fr/loi-relance-logement-adopte-lassemblee-le-texte-attend-son-arbitrage-final-le-2-decembre"
+        },
+        {
+          "titre": "Dossier législatif « Relance et décentralisation du logement »",
           "editeur": "Sénat",
-          "date": "mis à jour le 23 octobre 2026",
+          "date": "",
           "url": "https://www.senat.fr/dossier-legislatif/pjl25-801.html"
         },
         {
@@ -45,18 +134,6 @@
           "editeur": "Gouvernement",
           "date": "juin 2026",
           "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/DP_PJL-Relance-logement.pdf"
-        },
-        {
-          "titre": "Le projet de loi « Relance et décentralisation du logement » adopté par le Sénat",
-          "editeur": "Fédération nationale des Coop’HLM",
-          "date": "25 août 2026",
-          "url": "https://www.hlm.coop/actualites/all/21271"
-        },
-        {
-          "titre": "Relance et décentralisation du logement : le projet de loi arrive à l’Assemblée nationale",
-          "editeur": "Weka",
-          "date": "28 septembre 2026",
-          "url": "https://www.weka.fr/actualite/logement/article/relance-et-decentralisation-du-logement-le-projet-de-loi-arrive-a-l-assemblee-nationale-219222/"
         }
       ],
       "liens": [
@@ -219,7 +296,7 @@
         "défiscalisation immobilière 2026"
       ],
       "publie_le": "2026-11-08",
-      "mis_a_jour_le": "2026-11-08",
+      "mis_a_jour_le": "2026-12-01",
       "sources": [
         {
           "titre": "Loi de finances pour 2026 (analyse juridique)",
